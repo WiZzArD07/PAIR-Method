@@ -1,0 +1,9 @@
+@echo off
+echo Installing required packages...
+pip install -r requirements.txt
+
+echo Creating necessary directories...
+mkdir -p src\models
+
+echo Starting the application...
+streamlit run run.py 
